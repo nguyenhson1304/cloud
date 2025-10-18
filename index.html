@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nhận diện hình ảnh với AWS Rekognition</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>Nhận diện hình ảnh bằng AWS Rekognition</h1>
+  
+  <input type="file" id="fileInput" accept="image/*" />
+  <br/>
+  <img id="preview" src="#" alt="Xem trước ảnh" hidden />
+  <br/>
+  <button id="uploadBtn">Phân tích ảnh</button>
+
+  <div id="result" class="result" hidden>
+    <h3>Kết quả nhận diện:</h3>
+    <div id="labels"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
